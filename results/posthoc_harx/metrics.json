@@ -1,0 +1,185 @@
+{
+  "blocks": {
+    "rv_oc_h1": {
+      "dm": {
+        "har_vix_vs_har": {
+          "mean_loss_diff": -0.04521485148014141,
+          "p_value": 3.4041340031709666e-05,
+          "stat": -4.156186699169993
+        },
+        "har_x_vs_har": {
+          "mean_loss_diff": -0.0503669017793871,
+          "p_value": 1.5523989007615313e-05,
+          "stat": -4.3341994320929595
+        },
+        "lstm_aux_vs_har_vix": {
+          "mean_loss_diff": -0.0192162710561922,
+          "p_value": 0.0018895966431475841,
+          "seed_sign_agreement": 1.0,
+          "stat": -3.112145184455904
+        },
+        "lstm_aux_vs_har_x": {
+          "mean_loss_diff": -0.014064220756946511,
+          "p_value": 0.0034196992824282457,
+          "seed_sign_agreement": 1.0,
+          "stat": -2.931558121419734
+        }
+      },
+      "lstm_aux_vs_har_ci95": {
+        "ci_high": -0.03968057225924923,
+        "ci_low": -0.08918167281341799,
+        "mean_loss_diff": -0.06443112253633361,
+        "pct_reduction_ci": [
+          0.10429265631151909,
+          0.2343966586784332
+        ],
+        "pct_reduction_point": 0.16934465749497615
+      },
+      "n": 1630,
+      "qlike": {
+        "har": 0.3804733109944437,
+        "har_vix": 0.3352584595143024,
+        "har_x": 0.33010640921505663,
+        "lstm_aux": 0.3160421884581101
+      },
+      "share_of_lstm_gain_reached_by_har_vix": 0.7017548305889602,
+      "share_of_lstm_gain_reached_by_har_x": 0.781716968394963
+    },
+    "rv_oc_h5": {
+      "dm": {
+        "har_vix_vs_har": {
+          "mean_loss_diff": -0.04104737069247382,
+          "p_value": 0.0014760503004362935,
+          "stat": -3.1847932859715145
+        },
+        "har_x_vs_har": {
+          "mean_loss_diff": -0.04590841176654619,
+          "p_value": 0.0003568809334995038,
+          "stat": -3.5776375458067866
+        },
+        "lstm_aux_vs_har_vix": {
+          "mean_loss_diff": -0.009479024152869409,
+          "p_value": 0.13580217850357812,
+          "seed_sign_agreement": 1.0,
+          "stat": -1.4923475043896657
+        },
+        "lstm_aux_vs_har_x": {
+          "mean_loss_diff": -0.004617983078797029,
+          "p_value": 0.3885277828251783,
+          "seed_sign_agreement": 0.6,
+          "stat": -0.862521670357398
+        }
+      },
+      "lstm_aux_vs_har_ci95": {
+        "ci_high": -0.02515960406162433,
+        "ci_low": -0.0758931856290621,
+        "mean_loss_diff": -0.050526394845343214,
+        "pct_reduction_ci": [
+          0.09399138834793425,
+          0.2835221836540501
+        ],
+        "pct_reduction_point": 0.1887567860009922
+      },
+      "n": 1626,
+      "qlike": {
+        "har": 0.26767988540066384,
+        "har_vix": 0.22663251470819004,
+        "har_x": 0.2217714736341177,
+        "lstm_aux": 0.21715349055532066
+      },
+      "share_of_lstm_gain_reached_by_har_vix": 0.8123946071774201,
+      "share_of_lstm_gain_reached_by_har_x": 0.9086025612369083
+    },
+    "rv_tv_h1": {
+      "dm": {
+        "har_vix_vs_har": {
+          "mean_loss_diff": -0.05096303990315186,
+          "p_value": 1.0093974336822242e-05,
+          "stat": -4.429075104185006
+        },
+        "har_x_vs_har": {
+          "mean_loss_diff": -0.05671484253127668,
+          "p_value": 2.1515179434272724e-05,
+          "stat": -4.261010334143062
+        },
+        "lstm_aux_vs_har_vix": {
+          "mean_loss_diff": -0.029443593616933016,
+          "p_value": 0.008903560974995894,
+          "seed_sign_agreement": 1.0,
+          "stat": -2.6188866983397983
+        },
+        "lstm_aux_vs_har_x": {
+          "mean_loss_diff": -0.023691790988808203,
+          "p_value": 0.01678864173033756,
+          "seed_sign_agreement": 1.0,
+          "stat": -2.393772060976921
+        }
+      },
+      "lstm_aux_vs_har_ci95": {
+        "ci_high": -0.0516242534381073,
+        "ci_low": -0.1091890136020624,
+        "mean_loss_diff": -0.08040663352008486,
+        "pct_reduction_ci": [
+          0.1083220734267077,
+          0.22910898581753947
+        ],
+        "pct_reduction_point": 0.16871552962212358
+      },
+      "n": 1630,
+      "qlike": {
+        "har": 0.4765811048939811,
+        "har_vix": 0.42561806499082927,
+        "har_x": 0.41986626236270436,
+        "lstm_aux": 0.39617447137389616
+      },
+      "share_of_lstm_gain_reached_by_har_vix": 0.6338163615620304,
+      "share_of_lstm_gain_reached_by_har_x": 0.7053502932330804
+    },
+    "rv_tv_h5": {
+      "dm": {
+        "har_vix_vs_har": {
+          "mean_loss_diff": -0.03322423717541955,
+          "p_value": 0.01859195942339853,
+          "stat": -2.3559831224103873
+        },
+        "har_x_vs_har": {
+          "mean_loss_diff": -0.039109906159782555,
+          "p_value": 0.0036934884489499,
+          "stat": -2.9074354644831377
+        },
+        "lstm_aux_vs_har_vix": {
+          "mean_loss_diff": -0.018348729064165445,
+          "p_value": 0.06824049671757981,
+          "seed_sign_agreement": 1.0,
+          "stat": -1.8246294501184814
+        },
+        "lstm_aux_vs_har_x": {
+          "mean_loss_diff": -0.01246306007980244,
+          "p_value": 0.12083118003907467,
+          "seed_sign_agreement": 1.0,
+          "stat": -1.5521076994548557
+        }
+      },
+      "lstm_aux_vs_har_ci95": {
+        "ci_high": -0.024542026306816473,
+        "ci_low": -0.07860390617235352,
+        "mean_loss_diff": -0.051572966239584996,
+        "pct_reduction_ci": [
+          0.0853003221383739,
+          0.2732023197275278
+        ],
+        "pct_reduction_point": 0.17925132093295082
+      },
+      "n": 1626,
+      "qlike": {
+        "har": 0.28771317260683354,
+        "har_vix": 0.254488935431414,
+        "har_x": 0.24860326644705097,
+        "lstm_aux": 0.23614020636724856
+      },
+      "share_of_lstm_gain_reached_by_har_vix": 0.6442180777633495,
+      "share_of_lstm_gain_reached_by_har_x": 0.7583412204389293
+    }
+  },
+  "note": "POST-HOC diagnostic (added 2026-12, after the course submission): augmented-HAR check."
+}
