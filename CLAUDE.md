@@ -2,7 +2,7 @@
 
 Realized Volatility Prediction — MTH 5320 Deep Learning, Project 2. Can a small LSTM
 beat HAR at forecasting SPY realized volatility? Full scope, invariants, and design
-rationale are in `MANIFESTO.md` (v3, canonical) — read it before doing any work here.
+rationale are in `MANIFESTO.md` (v3, canonical).
 
 ## Environment
 
@@ -64,6 +64,4 @@ display / Segoe UI body / Cascadia Code-Consolas mono for all data, chart PNGs
 presented as light "exhibit" cards against the dark ground (matches their actual
 near-white matplotlib background rather than fighting it). `presentation/slides.pdf`
 is a widescreen (13.333in×7.5in) print export via the same Edge-headless technique as
-`REPORT.pdf`, for an offline fallback. Both verified by rendering in-browser and
-inspecting the exported PDF pages this session. **Remaining:** Strider review/edit
-pass and a timed rehearsal — due Wednesday evening (Zoom, ≤10 min).
+`REPORT.pdf`, for an offline fallback.
